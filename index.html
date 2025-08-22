@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nova — Modern Starter</title>
+    <meta name="description" content="A clean, responsive starting layout with modern design.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/workspace/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#" aria-label="Nova home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span class="brand-name">Nova</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#showcase">Showcase</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-ghost" href="#contact">Contact</a>
+          <a class="btn btn-primary" href="#get-started">Get Started</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span class="sr-only">Open navigation</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Introducing Nova</p>
+            <h1>Build beautiful sites faster with a refined starter</h1>
+            <p class="lede">A thoughtfully crafted, responsive layout featuring elegant typography, balanced spacing, and accessible components — ready to customize.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="#get-started">Get Started</a>
+              <a class="btn btn-ghost btn-lg" href="#showcase">View Showcase</a>
+            </div>
+            <div class="hero-aside">No build tools required — just HTML, CSS, and a sprinkle of JS.</div>
+          </div>
+          <div class="hero-media">
+            <div class="media-frame">
+              <div class="media-gradient" aria-hidden="true"></div>
+              <div class="media-card">
+                <div class="media-toolbar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="media-body">
+                  <div class="media-lines"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="container">
+          <h2 class="section-title">Everything you need to start strong</h2>
+          <div class="feature-grid">
+            <article class="card feature">
+              <div class="icon">⚡</div>
+              <h3>Fast by default</h3>
+              <p>Lean HTML and modern CSS deliver speed without complex tooling.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🎨</div>
+              <h3>Polished design</h3>
+              <p>Thoughtful typography, spacing, and color for a refined look.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">📱</div>
+              <h3>Responsive</h3>
+              <p>Mobile-first layout that adapts gracefully to any screen size.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🌗</div>
+              <h3>Dark mode ready</h3>
+              <p>Respects system preference with a future toggle built-in.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">♿</div>
+              <h3>Accessible</h3>
+              <p>Color contrast, focus states, and semantics included out of the box.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🧩</div>
+              <h3>Composable</h3>
+              <p>Simple building blocks to extend quickly and confidently.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="showcase" id="showcase">
+        <div class="container">
+          <h2 class="section-title">Showcase</h2>
+          <div class="card-grid">
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1520975922131-c9e310d9a82b?q=80&w=1200&auto=format&fit=crop" alt="Abstract gradient"/>
+              <div class="card-content">
+                <h3>Elegant Gradients</h3>
+                <p>Subtle, layered color treatments for a premium feel.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop" alt="Minimal workspace"/>
+              <div class="card-content">
+                <h3>Minimal Workflows</h3>
+                <p>Focus on content, not configuration.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1517816428104-797678c7cf0d?q=80&w=1200&auto=format&fit=crop" alt="Mobile devices"/>
+              <div class="card-content">
+                <h3>Mobile-First</h3>
+                <p>Designed to look great on any device.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing" id="pricing">
+        <div class="container">
+          <h2 class="section-title">Simple pricing</h2>
+          <div class="pricing-grid">
+            <article class="card price">
+              <h3>Starter</h3>
+              <p class="price-value">Free</p>
+              <ul>
+                <li>Responsive layout</li>
+                <li>Base components</li>
+                <li>System dark mode</li>
+              </ul>
+              <a class="btn btn-primary" href="#get-started">Use Starter</a>
+            </article>
+            <article class="card price featured">
+              <div class="badge">Popular</div>
+              <h3>Pro</h3>
+              <p class="price-value">$29</p>
+              <ul>
+                <li>Everything in Starter</li>
+                <li>Design tokens kit</li>
+                <li>Themeable components</li>
+              </ul>
+              <a class="btn btn-primary" href="#get-started">Get Pro</a>
+            </article>
+            <article class="card price">
+              <h3>Teams</h3>
+              <p class="price-value">$99</p>
+              <ul>
+                <li>Everything in Pro</li>
+                <li>Team license</li>
+                <li>Priority support</li>
+              </ul>
+              <a class="btn btn-primary" href="#get-started">Choose Teams</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="container">
+          <h2 class="section-title">Frequently asked questions</h2>
+          <div class="accordion">
+            <details>
+              <summary>Can I use this template commercially?</summary>
+              <p>Yes. You can use and customize it for personal or commercial projects.</p>
+            </details>
+            <details>
+              <summary>Does it support dark mode?</summary>
+              <p>Absolutely. It respects system preferences and includes a future toggle.</p>
+            </details>
+            <details>
+              <summary>Do I need a build step?</summary>
+              <p>No build step is required. Its pure HTML, CSS, and optional JS.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="get-started">
+        <div class="container cta-inner">
+          <h2>Ready to launch faster?</h2>
+          <p>Start from a solid foundation and make it yours.</p>
+          <a class="btn btn-primary btn-lg" href="#">Create your site</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#">
+            <span class="brand-mark" aria-hidden="true">✦</span>
+            <span class="brand-name">Nova</span>
+          </a>
+          <p class="small">Crafted starter for modern websites.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#features">Features</a>
+          <a href="#showcase">Showcase</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="legal small">
+          <span> A9 <span id="year"></span> Nova</span>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/workspace/script.js"></script>
+  </body>
+</html>
